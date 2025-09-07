@@ -1,6 +1,6 @@
 # Trabalho-PDS
 
-logo
+<img width="143" height="32" alt="logo" src="https://github.com/user-attachments/assets/0e9adaaf-a661-4672-8ec7-7baeb5317097" />
 
 ## Descrição Geral
 O **Trabalho-PDS** é um sistema web com frontend em **TypeScript** e backend em **Spring Boot (Java)** ...
@@ -9,8 +9,14 @@ O **Trabalho-PDS** é um sistema web com frontend em **TypeScript** e backend em
 Este software foi desenvolvido como trabalho da disciplina **Processo de Desenvolvimento de Software (PDS)** ...
 
 ## Prints das Telas
-- Tela x:  
-  print
+- Tela inicial do SimBora:  
+![pag1](https://github.com/user-attachments/assets/f9630f1a-c2b8-42c6-843f-1c7f03460a2e)
+- Tela de login
+![pag2](https://github.com/user-attachments/assets/0797db33-284f-4b2d-b834-beb385acdc3d)
+- Tela para buscar uma atividade
+![pag3](https://github.com/user-attachments/assets/003cf05b-86ae-4f42-9e36-66b05f2fa300)
+- Tela do perfil do usuário
+![pag4](https://github.com/user-attachments/assets/f2cdf0e0-d6e2-41eb-9711-8dc3a5199391)
 
 # Requisitos
 
