@@ -1,6 +1,7 @@
 # Trabalho-PDS
 
-Logo do aplicativo
+Logo do SimBora:
+
 <img width="143" height="32" alt="logo" src="https://github.com/user-attachments/assets/0e9adaaf-a661-4672-8ec7-7baeb5317097" />
 
 ## Descrição Geral
