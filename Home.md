@@ -112,6 +112,7 @@ flowchart LR
     A -->|Bearer Token| J
     B -->|Validação| S
     S -->|Gera/Valida| J
+```
 
 ### Projeto de Componentes
 **Backend (Java + Spring Boot):**
