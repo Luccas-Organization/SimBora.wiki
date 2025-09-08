@@ -97,6 +97,19 @@ Representação simplificada:
 [ Usuário ]
 |
 [Frontend SPA] → [API REST - Spring Boot] → [Banco de Dados]
+```mermaid
+flowchart LR
+    A[Frontend (SPA)\nReact + TypeScript] <--> B[API REST\nSpring Boot]
+    B <--> C[(Database SQL)\nUsers, Activities, Matches]
+
+    subgraph Security
+      J[JWT]
+      S[Spring Security]
+    end
+
+    A -->|Bearer Token| J
+    B -->|Validação| S
+    S -->|Gera/Valida| J
 
 ### Projeto de Componentes
 **Backend (Java + Spring Boot):**
