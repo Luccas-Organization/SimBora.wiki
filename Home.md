@@ -111,11 +111,14 @@ Representação simplificada:
 - **Serviço AuthService**: comunicação com a API e gerenciamento de tokens.  
 - **Componentes de UI**: formulários, listas de parceiros, calendário de treinos.  
 
-### Sketch Arquitetural (conceitual)
-+-------------------+ +-----------------------+ +------------------+
-| Frontend (SPA) | <---->| Backend (SpringBoot) | <---->| Database (SQL) |
-| React + TS | | Controllers & Services| | Users, Matches |
-+-------------------+ +-----------------------+ +------------------+
+### 🔹 Sketch Arquitetural (visão conceitual)
+
+```text
++-------------------+       +-----------------------+       +------------------+
+|   Frontend (SPA)  | <---->|  Backend (SpringBoot) | <---->|  Database (SQL)  |
+|   React + TS      |       | Controllers & Services|       | Users, Matches   |
++-------------------+       +-----------------------+       +------------------+
+
 
 
 ---
