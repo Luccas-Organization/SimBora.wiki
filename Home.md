@@ -97,8 +97,9 @@ Representação simplificada:
 [ Usuário ]
 |
 [Frontend SPA] → [API REST - Spring Boot] → [Banco de Dados]
-### 🔹 Diagrama Arquitetural (alto nível)
 
+### 🔹 Diagrama Arquitetural (alto nível)
+???
 
 ### Projeto de Componentes
 **Backend (Java + Spring Boot):**
@@ -107,11 +108,13 @@ Representação simplificada:
 - **TokenService** → Geração e validação de tokens JWT.  
 - **SecurityFilter** → Intercepta requisições e valida autenticação.  
 - **UserService / UserRepository / User (entity)** → Regras de negócio e persistência.  
+???
 
 **Frontend (TypeScript):**
 - **Páginas principais**: Login, Registro, Dashboard, Perfil.  
 - **Serviço AuthService**: comunicação com a API e gerenciamento de tokens.  
 - **Componentes de UI**: formulários, listas de parceiros, calendário de treinos.  
+???
 
 ### 🔹 Sketch Arquitetural (visão conceitual)
 ```text
@@ -120,6 +123,7 @@ Representação simplificada:
 |   React + TS      |       | Controllers & Services|       | Users, Matches   |
 +-------------------+       +-----------------------+       +------------------+
 ```
+???
 
 
 ---
@@ -137,23 +141,5 @@ Representação simplificada:
 - Gerenciamento de variáveis sensíveis (como `JWT_SECRET`) exigiu ajustes fora do versionamento.  
 - O escopo precisou ser revisado ao longo das sprints para garantir qualidade, o que adiou algumas histórias.  
 - Integração contínua entre frontend e backend apresentou falhas nas primeiras versões, demandando esforço extra de testes.  
-
----
-
----
-
-## ✅ Conclusão
-
-### Lições Aprendidas
-- O uso do **Scrum** ajudou a organizar o trabalho em sprints curtas e a manter entregas constantes.  
-- A divisão clara de papéis (frontend, backend, testes, documentação) aumentou a produtividade.  
-- Trabalhar com **Spring Security + JWT** trouxe aprendizado prático sobre autenticação e segurança.  
-- A integração entre frontend e backend evidenciou a importância de **contratos de API bem definidos**.  
-
-### Dificuldades Encontradas
-- Configuração de **CORS** e permissões de segurança gerou retrabalho inicial.  
-- Gerenciamento de variáveis sensíveis (como `JWT_SECRET`) exigiu ajustes fora do versionamento.  
-- O escopo precisou ser revisado ao longo das sprints para garantir qualidade, o que adiou algumas histórias.  
-- Integração contínua entre frontend e backend apresentou falhas nas primeiras versões, demandando esforço extra de testes.  
-
+???
 ---
