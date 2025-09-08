@@ -99,20 +99,6 @@ Representação simplificada:
 [Frontend SPA] → [API REST - Spring Boot] → [Banco de Dados]
 ### 🔹 Diagrama Arquitetural (alto nível)
 
-```mermaid
-flowchart LR
-    A[Frontend (SPA<br/>React + TypeScript)] <--> B[API REST<br/>Spring Boot]
-    B <--> C[(Database SQL<br/>Users, Activities, Matches)]
-
-    subgraph Security
-      J[JWT]
-      S[Spring Security]
-    end
-
-    A -->|Bearer Token| J
-    B -->|Validação| S
-    S -->|Gera/Valida| J
-```
 
 ### Projeto de Componentes
 **Backend (Java + Spring Boot):**
@@ -128,7 +114,12 @@ flowchart LR
 - **Componentes de UI**: formulários, listas de parceiros, calendário de treinos.  
 
 ### 🔹 Sketch Arquitetural (visão conceitual)
-
+```text
++-------------------+       +-----------------------+       +------------------+
+|   Frontend (SPA)  | <---->|  Backend (SpringBoot) | <---->|  Database (SQL)  |
+|   React + TS      |       | Controllers & Services|       | Users, Matches   |
++-------------------+       +-----------------------+       +------------------+
+```
 
 
 ---
