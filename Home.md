@@ -113,12 +113,11 @@ Representação simplificada:
 
 ### 🔹 Sketch Arquitetural (visão conceitual)
 
-```text
-+-------------------+       +-----------------------+       +------------------+
-|   Frontend (SPA)  | <---->|  Backend (SpringBoot) | <---->|  Database (SQL)  |
-|   React + TS      |       | Controllers & Services|       | Users, Matches   |
-+-------------------+       +-----------------------+       +------------------+
-
+```mermaid
+flowchart LR
+    A[Frontend (SPA)<br/>React + TS] <--> B[Backend<br/>Spring Boot<br/>Controllers & Services]
+    B <--> C[(Database SQL<br/>Users, Matches)]
+```
 
 
 ---
