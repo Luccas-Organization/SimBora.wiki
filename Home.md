@@ -97,10 +97,12 @@ Representação simplificada:
 [ Usuário ]
 |
 [Frontend SPA] → [API REST - Spring Boot] → [Banco de Dados]
+### 🔹 Diagrama Arquitetural (alto nível)
+
 ```mermaid
 flowchart LR
-    A[Frontend (SPA)\nReact + TypeScript] <--> B[API REST\nSpring Boot]
-    B <--> C[(Database SQL)\nUsers, Activities, Matches]
+    A[Frontend (SPA<br/>React + TypeScript)] <--> B[API REST<br/>Spring Boot]
+    B <--> C[(Database SQL<br/>Users, Activities, Matches)]
 
     subgraph Security
       J[JWT]
@@ -126,11 +128,6 @@ flowchart LR
 
 ### 🔹 Sketch Arquitetural (visão conceitual)
 
-```mermaid
-flowchart LR
-    A[Frontend (SPA)<br/>React + TS] <--> B[Backend<br/>Spring Boot<br/>Controllers & Services]
-    B <--> C[(Database SQL<br/>Users, Matches)]
-```
 
 
 ---
