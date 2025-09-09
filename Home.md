@@ -5,7 +5,10 @@
 ---
 
 ## 📌 Introdução
-O **SimBora** é um sistema web que tem como objetivo **unir pessoas para a prática de atividades físicas em conjunto**. Inspirado na lógica de aplicativos de relacionamento, o diferencial do SimBora é que o "match" acontece em torno de esportes e treinos.  
+A ideia do **SimBora** surgiu da percepção de que muitas pessoas acabam desistindo ou deixando de praticar atividades físicas por falta de companhia. O sedentarismo, cada vez mais comum, está diretamente ligado à desmotivação e ao isolamento, e grande parte disso ocorre porque nem sempre é fácil encontrar alguém que goste da mesma atividade ou que esteja disponível nos mesmos horários e locais. Diante disso, desenvolvemos o aplicativo com o objetivo de conectar pessoas com interesses esportivos em comum, facilitando a formação de parcerias de treino e tornando a prática de exercícios mais acessível, motivadora e social.
+
+O **SimBora** é um sistema web que tem como objetivo **unir pessoas para a prática de atividades físicas em conjunto**. Inspirado na lógica de aplicativos de relacionamento, o diferencial do SimBora é que o "match" acontece em torno de esportes e treinos.
+
 
 Na página inicial, o usuário pode:
 - Selecionar um esporte de interesse.  
