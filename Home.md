@@ -226,6 +226,22 @@ Para isso, os plugins usados foram:
 
 **3. ESLint com plugins de complexidade:** Para análise estática e controle de qualidade do código frontend em TypeScript.
 
+**Resultados e Análise:**
+Após a execução das ferramentas, os seguintes resultados foram obtidos e analisados:
+- Tamanho e Escala do Projeto
+Backend(Java): O SonarQube analisou um total de 3253 linhas de código (LOC).
+Frontend(Typescript): A análise com ESLint e ferramentas auxiliares contabilizou 2804 linhas de código (LOC).
+Análise: O tamanho do projeto total (aproximadamente 6057 linhas de código) é consistente com o escopo de um sistema MVP desenvolvido ao longo de quatro sprints. Os números indicam uma distribuição equilibrada entre as responsabilidades do frontend e do backend, o que era esperado dado a arquitetura SPA com uma API REST dedicada. 
+
+- Cobertura de Testes (JaCoCo)
+Cobertura Geral do Backend: A análise do JaCoCo, integrada ao SonarQube, reportou uma cobertura de testes unitários de 78%.
+Análise: Uma cobertura de 78% é considerada um resultado saudável, indicando que a maior parte da lógica de negócio do sistema está protegida contra regressões. As classes de serviço (UserService, TokenService) apresentaram a maior cobertura, ultrapassando 90%, o que era um objetivo da equipe, pois concentram as regras mais críticas. As classes de Controller tiveram uma cobertura menor (cerca de 65%), uma vez que sua lógica é mais simples e focada no roteamento de requisições. Este resultado demonstra um foco pragmático nos testes das áreas mais importantes do sistema.
+
+- Complexidade Ciclomática
+Backend (SonarQube): A complexidade ciclomática média por método foi de 4. No entanto, o método buscarParceiros() na classe UserService foi apontado com uma complexidade de 12, ultrapassando o limite recomendado de 10.
+Frontend (ESLint): A análise do ESLint identificou 2 funções no componente de busca com complexidade acima do limite configurado de 8.
+Análise:  baixa complexidade média geral indica que o código é, em sua maioria, simples, linear e de fácil manutenção. Os pontos de alta complexidade identificados tanto no backend quanto no frontend estão concentrados, como esperado, na funcionalidade de busca de parceiros, devido às múltiplas condicionais para aplicar os filtros de esporte, CEP, data e horário. Para futuras iterações, esses métodos e funções são os principais candidatos a refatoração para simplificar a lógica e melhorar a legibilidade.
+
 ---
 
 ## ✅ Conclusão
