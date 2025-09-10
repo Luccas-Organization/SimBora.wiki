@@ -85,6 +85,20 @@ O projeto foi desenvolvido seguindo a metodologia **Scrum**, organizada em 4 spr
 
 > ⚠️ Backlog inicial, backlog final, gráficos burndown e análise de transbordo de tarefas devem ser adicionados futuramente (prints do Jira).  
 
+### Discussão sobre Transbordos de Tarefas (Spillover)
+**Análise:**
+Durante a execução do projeto, não ocorreu transbordo de tarefas.
+- A equipe conseguiu manter um ritmo de desenvolvimento constante e cumprir o escopo planejado para cada um dos quatro Sprints. Isso se deve a um bom trabalho de quebra de tarefas durante o planejamento (Sprint Planning) e à comunicação diária, que permitiu identificar e resolver impedimentos rapidamente.
+
+obs: Mesmo que não seja considerado um transbordo, em apenas 4 sprints, não foi possível realizar todas as histórias presentes no backlog. Conformes avançamos, mais e mais histórias iam surgindo e, num período de 1 mês (4 sprints de 1 semana cada) não foi possível executar todas as histórias. Porém, todas as histórias que foram para a Sprint foram concluídas pois, toda a equipe, focaram intensamente em cada história e sub-tarefas.
+
+### Backlog inicial vs Backlog Final
+Comparando o backlog inicial e o final, podemos analisarmos a evolução do escopo do projeto. 
+**Análise:**
+O que foi planejado inicialmente foi parcialmente executado com alterações. 
+- O escopo principal (funcionalidades mais importantes do projeto como cadastro de usuário, editar perfil, busca de parceiros) foram implementadas. Porém, conforme avançamos, mais e mais funcionalidades necessárias foram surgindo com a demanda. Por conta disso, histórias que, anteriormente, haviam uma prioridade alta, foram "diminuídas" para outras funcionalidades que surgiram com nossa necessidade. Isso demonstra a importância e vantagem do método ágil que utilizamos durante o projeto.
+
+
 ---
 
 ## 🏗️ Análise e Projeto do Software
