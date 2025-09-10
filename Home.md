@@ -102,7 +102,7 @@ Representação simplificada:
 [Frontend SPA] → [API REST - Spring Boot] → [Banco de Dados]
 
 ### 🔹 Diagrama Arquitetural (alto nível)
-<img width="1080" height="484" alt="Diagrama em branco" src="https://github.com/user-attachments/assets/148b3007-feab-4bbd-9122-02bcd4985900" />
+<img width="1080" height="484" alt="Diagrama em branco (1)" src="https://github.com/user-attachments/assets/76078281-4a7b-40cd-ad4d-de8a56266377" />
 Este diagrama ilustra como o usuário interage exclusivamente com o Frontend, que por sua vez se comunica com o Backend via requisiçõe HTTP para a API REST. O Backend é o único componente que tem acesso direto ao Banco de Dados, garantindo a integridade e a segurança dos dados. 
 
 
@@ -130,6 +130,7 @@ O frontend foi componentizado para maximizar o reuso do código e facilitar a ma
 |   React + TS      |       | Controllers & Services|       | Users, Matches   |
 +-------------------+       +-----------------------+       +------------------+
 ```
+
 
 ### Propriedades e Princípios de Projeto
 **Princípio da Responsabilidade Única(Single Responsibility Principle - SRP**
