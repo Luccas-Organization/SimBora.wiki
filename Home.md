@@ -314,7 +314,9 @@ public class AtividadeService {
 Para avaliar a qualidade e a complexidade do código-fonte do SimBora, planejamos a análise de três métricas principais. A medição final será realizada com plugins e ferramentas para garantir a precisão. 
 
 **Tamanho:** Medido através do número de Linhas do Código. Esta métrica nos dá uma noção da escala do projeto.
+
 **Coesão:**  Refere-se a quão focadas e relacionadas são as responsabilidades de um único módulo/classe. Uma alta coesão é desejável.
+
 **Acoplamento:** Mede o grau de interdependência entre diferentes módulos. Um baixo acoplamento é o ideal, pois torna o sistema mais fácil de manter. O acoplamento pode ser avaliado analisando o número de dependências que uma classe tem de outras.
 
 Para isso, os plugins usados foram:
