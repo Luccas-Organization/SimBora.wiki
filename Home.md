@@ -102,22 +102,27 @@ Representação simplificada:
 [Frontend SPA] → [API REST - Spring Boot] → [Banco de Dados]
 
 ### 🔹 Diagrama Arquitetural (alto nível)
-???
+<img width="947" height="421" alt="image" src="https://github.com/user-attachments/assets/eb6b2667-cbf2-4cbe-a8fd-1b3d71d2c0b5" />
+
+Este diagrama ilustra como o usuário interage exclusivamente com o Frontend, que por sua vez se comunica com o Backend via requisiçõe HTTP para a API REST. O Backend é o único componente que tem acesso direto ao Banco de Dados, garantindo a integridade e a segurança dos dados. 
+
 
 ### Projeto de Componentes
 **Backend (Java + Spring Boot):**
+Os componentes do backend foram estruturados seguindo as convenções do Spring Boot e os princípios de design para sistemas robustos.
+
 - **AuthController** → Endpoints de login e registro.  
 - **UserController** → Gerenciamento de perfis.  
 - **TokenService** → Geração e validação de tokens JWT.  
 - **SecurityFilter** → Intercepta requisições e valida autenticação.  
 - **UserService / UserRepository / User (entity)** → Regras de negócio e persistência.  
-???
 
 **Frontend (TypeScript):**
+O frontend foi componentizado para maximizar o reuso do código e facilitar a manuntenção.
+
 - **Páginas principais**: Login, Registro, Dashboard, Perfil.  
 - **Serviço AuthService**: comunicação com a API e gerenciamento de tokens.  
 - **Componentes de UI**: formulários, listas de parceiros, calendário de treinos.  
-???
 
 ### 🔹 Sketch Arquitetural (visão conceitual)
 ```text
@@ -126,8 +131,48 @@ Representação simplificada:
 |   React + TS      |       | Controllers & Services|       | Users, Matches   |
 +-------------------+       +-----------------------+       +------------------+
 ```
-???
 
+### Propriedades e Princípios de Projeto
+**Princípio da Responsabilidade Única(Single Responsibility Principle - SRP**
+Este princípio dita que uma classe ou componente deve ter apenas um motivo para mudar. Aplicamos isso de forma clara no backend:
+
+- **AuthController**: lida apenas com a autenticação.
+- **UserController**: Lida apenas com as operações do usuário.
+- **TokenService**: É unicamente focado em operações de token JWT, separando essa preocupação do processo de autenticação.
+
+Exemplo do código (Backend - Java):
+```text
+
+```
+
+
+**Inversão da Dependência (Dependency Inversion Principle - DIP)**
+O DIP é utilizado várias vezes no nosso projeto. Em vez de classes de alto nível (Controllers, Services) criarem suas próprias dependências (Services, Repositories), ela as recebem de fora (do container do Spring). Isso desacopla os componentes e facilita a substituição de testes. 
+
+Exemplo do código (Backend - Java):
+```text
+
+```
+
+**Não se repita (Don't Repeat Yourself - DRY)**
+No frontend, o princípio de DRY foi fundamental. Criamos componentes UI genéricos que são reutilizados em várias partes da aplicação, evitando a duplicação de código e garantindo consistência.
+
+Exemplo de código (Frontend - ):
+```text
+
+```
+
+## Métricas do Código-Fonte
+Para avaliar a qualidade e a complexidade do código-fonte do SimBora, planejamos a análise de três métricas principais. A medição final será realizada com plugins e ferramentas para garantir a precisão. 
+
+**Tamanho:** Medido através do número de Linhas do Código. Esta métrica nos dá uma noção da escala do projeto.
+**Coesão:**  Refere-se a quão focadas e relacionadas são as responsabilidades de um único módulo/classe. Uma alta coesão é desejável.
+**Acoplamento:** Mede o grau de interdependência entre diferentes módulos. Um baixo acoplamento é o ideal, pois torna o sistema mais fácil de manter. O acoplamento pode ser avaliado analisando o número de dependências que uma classe tem de outras.
+
+Para isso, os plugins usados foram: 
+**1. SonarQube:** Para uma análise completa e contínua do código backend Java.
+**2. JaCoCo (Java Code Coverage):** Para medir a cobertura de testes, que é um indicador indireto da qualidade e manunteniblidade. 
+**3. ESLint com plugins de complexidade:** Para análise estática e controle de qualidade do código frontend em TypeScript.
 
 ---
 
