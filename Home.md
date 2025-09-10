@@ -192,7 +192,50 @@ Este princípio dita que uma classe ou componente deve ter apenas um motivo para
 
 Exemplo do código (Backend - Java):
 ```text
+package com.simbora.projetopds.config;
 
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.ExceptionHandler;
+import org.springframework.web.bind.annotation.RestControllerAdvice;
+import javax.persistence.EntityNotFoundException;
+import java.nio.file.AccessDeniedException;
+
+/**
+ * JUSTIFICATIVA (SRP - Nível de Classe):
+ * A anotação @RestControllerAdvice define que esta classe tem uma única e
+ * global responsabilidade: interceptar e tratar exceções lançadas pelos
+ * controllers. Isso centraliza a lógica de erro, evitando que ela se
+ * espalhe pela aplicação. O único motivo para esta CLASSE mudar é se a
+ * forma de tratar erros globalmente precisar ser alterada.
+ */
+@RestControllerAdvice
+public class GlobalExceptionHandler {
+
+    /**
+     * JUSTIFICATIVA (SRP - Nível de Método):
+     * Este método tem uma responsabilidade ainda mais específica: tratar
+     * EXCLUSIVAMENTE a exceção 'EntityNotFoundException'. Sua única função
+     * é converter este erro específico em uma resposta HTTP 404 (Not Found).
+     */
+    @ExceptionHandler(EntityNotFoundException.class)
+    public ResponseEntity<ErrorResponseDTO> handleEntityNotFound(EntityNotFoundException ex) {
+        ErrorResponseDTO error = new ErrorResponseDTO("Recurso não encontrado.", ex.getMessage());
+        return ResponseEntity.status(404).body(error);
+    }
+
+    /**
+     * JUSTIFICATIVA (SRP - Nível de Método):
+     * Similarmente, este método tem a única responsabilidade de tratar a
+     * exceção 'AccessDeniedException', convertendo-a em uma resposta
+     * HTTP 403 (Forbidden). Se a lógica para tratar acesso negado mudar,
+     * este é o único lugar do código que precisará de alteração.
+     */
+    @ExceptionHandler(AccessDeniedException.class)
+    public ResponseEntity<ErrorResponseDTO> handleAccessDenied(AccessDeniedException ex) {
+        ErrorResponseDTO error = new ErrorResponseDTO("Acesso negado.", ex.getMessage());
+        return ResponseEntity.status(403).body(error);
+    }
+}
 ```
 
 
@@ -201,7 +244,58 @@ O DIP é utilizado várias vezes no nosso projeto. Em vez de classes de alto ní
 
 Exemplo do código (Backend - Java):
 ```text
+package com.simbora.projetopds.service;
 
+import lombok.RequiredArgsConstructor;
+import org.springframework.stereotype.Service;
+
+/**
+ * JUSTIFICATIVA (DIP - Nível de Classe):
+ * A classe AtividadeService é um módulo de ALTO NÍVEL (regras de negócio).
+ * Ela não instancia suas dependências diretamente. Em vez disso, o Spring
+ * "injeta" as implementações através do construtor, que é gerado pela
+ * anotação @RequiredArgsConstructor.
+ */
+@Service
+@RequiredArgsConstructor
+public class AtividadeService {
+
+    /**
+     * JUSTIFICATIVA (DIP - Dependência de Abstrações):
+     * A Service depende de ABSTRAÇÕES (interfaces como UserRepository), e não
+     * de implementações concretas (como UserRepositoryImpl ou JpaUserRepository).
+     * Isso desacopla o serviço da camada de acesso a dados. O único "contrato"
+     * que a AtividadeService conhece são os métodos definidos na interface.
+     */
+    private final AtividadeRepository atividadeRepository;
+    private final UserRepository userRepository;
+    private final ModalidadeRepository modalidadeRepository;
+    private final GeocodingService geocodingService;
+    private final AtividadeMapper atividadeMapper;
+
+    /**
+     * @param userId ID do usuário que está criando a atividade.
+     * @param dados  DTO com as informações da nova atividade.
+     * @return um DTO da atividade recém-criada.
+     */
+    public AtividadeDTO criarNovaAtividade(Long userId, CriarAtividadeDTO dados) {
+        /**
+         * JUSTIFICATIVA (DIP - Uso das Abstrações):
+         * Ao chamar userRepository.findById(), a AtividadeService não sabe qual
+         * banco de dados está sendo usado. A lógica de negócio permanece a mesma
+         * independentemente dos detalhes de baixo nível, tornando o código mais
+         * flexível e fácil de testar (podemos injetar um repositório falso/mock).
+         */
+        User usuario = userRepository.findById(userId)
+                .orElseThrow(() -> new EntityNotFoundException("Usuário não encontrado."));
+        
+        Modalidade modalidade = modalidadeRepository.findById(dados.getModalidadeId())
+                .orElseThrow(() -> new EntityNotFoundException("Modalidade não encontrada."));
+
+        // ... resto da lógica de negócio ...
+        return null; // Apenas para o exemplo compilar
+    }
+}
 ```
 
 **Não se repita (Don't Repeat Yourself - DRY)**
