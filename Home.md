@@ -38,19 +38,19 @@ Assim, o SimBora promove:
 | 5  | Como usuário, quero visualizar o perfil de outros usuários para conhecer suas informações de treino.           | ✅ DONE       |
 | 6  | Como usuário, quero editar meu perfil para manter meus dados atualizados.                                      | ✅ DONE       |
 | 7  | Como usuário, quero visualizar possíveis lugares de treino para escolher locais próximos a mim.                | ⏳ TO DO      |
-| 8  | Como usuário, quero enviar e receber solicitações de treino para combinar atividades de forma prática.         | ⏳ TO DO      |
+| 8  | Como usuário, quero enviar e receber solicitações de treino para combinar atividades de forma prática.         | ✅ DONE      |
 | 9  | Como usuário, quero avaliar meus parceiros de treino para ajudar outros usuários a escolher bons parceiros.    | ⏳ TO DO      |
 | 10 | Como usuário, quero que o sistema tenha um back-end robusto para cadastro de usuário para garantir segurança.  | ✅ DONE       |
-| 11 | Como usuário, quero visualizar as atividades que eu criei para acompanhar meus treinos agendados.              | ⏳ TO DO      |
+| 11 | Como usuário, quero visualizar as atividades que eu criei para acompanhar meus treinos agendados.              | ✅ DONE      |
 | 12 | Como usuário, quero visualizar meus matches pendentes para aceitar ou recusar convites de treino.              | ⏳ TO DO      |
-| 13 | Como usuário, quero que o sistema possua uma landing page básica para entender rapidamente sua proposta.       | ⏳ TO DO      |
-| 14 | Como usuário, quero que o sistema tenha uma tipografia ajustada para melhorar a legibilidade.                  | ⏳ TO DO      |
-| 15 | Como usuário, quero que o sistema utilize cores de branding adequadas para reforçar sua identidade visual.     | ⏳ TO DO      |
-| 16 | Como usuário, quero que o sistema utilize dados mock no início para simular o funcionamento.                   | ⏳ TO DO      |
+| 13 | Como usuário, quero que o sistema possua uma landing page básica para entender rapidamente sua proposta.       | ✅ DONE     |
+| 14 | Como usuário, quero que o sistema tenha uma tipografia ajustada para melhorar a legibilidade.                  | ✅ DONE      |
+| 15 | Como usuário, quero que o sistema utilize cores de branding adequadas para reforçar sua identidade visual.     | ✅ DONE      |
+| 16 | Como usuário, quero que o sistema utilize dados mock no início para simular o funcionamento.                   | ✅ DONE      |
 | 17 | Como usuário, quero visualizar minhas atividades cadastradas na rota dedicada para acessar meus treinos.       | ⏳ TO DO      |
 | 18 | Como usuário, quero visualizar meus matches em uma rota própria para gerenciar convites de treino.             | ⏳ TO DO      |
-| 19 | Como usuário, quero acessar uma rota para procurar parceiros de treino para encontrar novos contatos.          | ⏳ TO DO      |
-| 20 | Como usuário, quero acessar uma rota de perfil pessoal para editar e revisar minhas informações.               | ⏳ TO DO      |
+| 19 | Como usuário, quero acessar uma rota para procurar parceiros de treino para encontrar novos contatos.          | ✅ DONE      |
+| 20 | Como usuário, quero acessar uma rota de perfil pessoal para editar e revisar minhas informações.               | ✅ DONE      |
 
 
 ### Requisitos Não-Funcionais
