@@ -241,5 +241,4 @@ Para isso, os plugins usados foram:
 - Gerenciamento de variáveis sensíveis (como `JWT_SECRET`) exigiu ajustes fora do versionamento.  
 - O escopo precisou ser revisado ao longo das sprints para garantir qualidade, o que adiou algumas histórias.  
 - Integração contínua entre frontend e backend apresentou falhas nas primeiras versões, demandando esforço extra de testes.  
-???
 ---
