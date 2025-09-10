@@ -168,7 +168,8 @@ Para avaliar a qualidade e a complexidade do código-fonte do SimBora, planejamo
 **Coesão:**  Refere-se a quão focadas e relacionadas são as responsabilidades de um único módulo/classe. Uma alta coesão é desejável.
 **Acoplamento:** Mede o grau de interdependência entre diferentes módulos. Um baixo acoplamento é o ideal, pois torna o sistema mais fácil de manter. O acoplamento pode ser avaliado analisando o número de dependências que uma classe tem de outras.
 
-Para isso, os plugins usados foram: 
+Para isso, os plugins usados foram:
+
 **1. SonarQube:** Para uma análise completa e contínua do código backend Java.
 
 **2. JaCoCo (Java Code Coverage):** Para medir a cobertura de testes, que é um indicador indireto da qualidade e manunteniblidade. 
