@@ -157,6 +157,8 @@ Este diagrama ilustra como o usuário interage exclusivamente com o Frontend, qu
 
 
 ### Projeto de Componentes
+
+
 **Backend (Java + Spring Boot):**
 Os componentes do backend foram estruturados seguindo as convenções do Spring Boot e os princípios de design para sistemas robustos.
 
@@ -182,7 +184,10 @@ O frontend foi componentizado para maximizar o reuso do código e facilitar a ma
 ```
 
 
+
 ### Propriedades e Princípios de Projeto
+
+
 **Princípio da Responsabilidade Única(Single Responsibility Principle - SRP**
 
 Este princípio dita que uma classe ou componente deve ter apenas um motivo para mudar. Aplicamos isso de forma clara no backend:
