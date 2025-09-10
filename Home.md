@@ -170,7 +170,9 @@ Para avaliar a qualidade e a complexidade do código-fonte do SimBora, planejamo
 
 Para isso, os plugins usados foram: 
 **1. SonarQube:** Para uma análise completa e contínua do código backend Java.
+
 **2. JaCoCo (Java Code Coverage):** Para medir a cobertura de testes, que é um indicador indireto da qualidade e manunteniblidade. 
+
 **3. ESLint com plugins de complexidade:** Para análise estática e controle de qualidade do código frontend em TypeScript.
 
 ---
