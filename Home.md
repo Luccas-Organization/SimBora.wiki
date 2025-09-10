@@ -102,8 +102,7 @@ Representação simplificada:
 [Frontend SPA] → [API REST - Spring Boot] → [Banco de Dados]
 
 ### 🔹 Diagrama Arquitetural (alto nível)
-<img width="947" height="421" alt="image" src="https://github.com/user-attachments/assets/eb6b2667-cbf2-4cbe-a8fd-1b3d71d2c0b5" />
-
+<img width="1080" height="484" alt="Diagrama em branco" src="https://github.com/user-attachments/assets/148b3007-feab-4bbd-9122-02bcd4985900" />
 Este diagrama ilustra como o usuário interage exclusivamente com o Frontend, que por sua vez se comunica com o Backend via requisiçõe HTTP para a API REST. O Backend é o único componente que tem acesso direto ao Banco de Dados, garantindo a integridade e a segurança dos dados. 
 
 
