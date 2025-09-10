@@ -52,6 +52,7 @@ Assim, o SimBora promove:
 | 19 | Como usuário, quero acessar uma rota para procurar parceiros de treino para encontrar novos contatos.          | ⏳ TO DO      |
 | 20 | Como usuário, quero acessar uma rota de perfil pessoal para editar e revisar minhas informações.               | ⏳ TO DO      |
 
+
 ### Requisitos Não-Funcionais
 - Autenticação via **JWT** com expiração adequada.  
 - Configuração de **CORS** por ambiente.  
