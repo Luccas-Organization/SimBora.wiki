@@ -300,11 +300,6 @@ public class AtividadeService {
 }
 ```
 
-**Não se repita (Don't Repeat Yourself - DRY)**
-
-No frontend, o princípio de DRY foi fundamental. Criamos componentes UI genéricos que são reutilizados em várias partes da aplicação, evitando a duplicação de código e garantindo consistência.
-
----
 
 ## Métricas do Código-Fonte
 Para avaliar a qualidade e a complexidade do código-fonte do SimBora, planejamos a análise de três métricas principais. A medição final será realizada com plugins e ferramentas para garantir a precisão. 
