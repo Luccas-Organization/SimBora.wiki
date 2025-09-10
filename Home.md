@@ -184,6 +184,7 @@ O frontend foi componentizado para maximizar o reuso do código e facilitar a ma
 
 ### Propriedades e Princípios de Projeto
 **Princípio da Responsabilidade Única(Single Responsibility Principle - SRP**
+
 Este princípio dita que uma classe ou componente deve ter apenas um motivo para mudar. Aplicamos isso de forma clara no backend:
 
 - **AuthController**: lida apenas com a autenticação.
@@ -240,6 +241,7 @@ public class GlobalExceptionHandler {
 
 
 **Inversão da Dependência (Dependency Inversion Principle - DIP)**
+
 O DIP é utilizado várias vezes no nosso projeto. Em vez de classes de alto nível (Controllers, Services) criarem suas próprias dependências (Services, Repositories), ela as recebem de fora (do container do Spring). Isso desacopla os componentes e facilita a substituição de testes. 
 
 Exemplo do código (Backend - Java):
@@ -299,12 +301,10 @@ public class AtividadeService {
 ```
 
 **Não se repita (Don't Repeat Yourself - DRY)**
+
 No frontend, o princípio de DRY foi fundamental. Criamos componentes UI genéricos que são reutilizados em várias partes da aplicação, evitando a duplicação de código e garantindo consistência.
 
-Exemplo de código (Frontend - ):
-```text
-
-```
+---
 
 ## Métricas do Código-Fonte
 Para avaliar a qualidade e a complexidade do código-fonte do SimBora, planejamos a análise de três métricas principais. A medição final será realizada com plugins e ferramentas para garantir a precisão. 
