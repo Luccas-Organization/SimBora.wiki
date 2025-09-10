@@ -155,6 +155,10 @@ Representação simplificada:
 <img width="1080" height="484" alt="Diagrama em branco (1)" src="https://github.com/user-attachments/assets/76078281-4a7b-40cd-ad4d-de8a56266377" />
 Este diagrama ilustra como o usuário interage exclusivamente com o Frontend, que por sua vez se comunica com o Backend via requisiçõe HTTP para a API REST. O Backend é o único componente que tem acesso direto ao Banco de Dados, garantindo a integridade e a segurança dos dados. 
 
+### 🔹 Diagrama UML
+
+<img width="3720" height="3203" alt="UML_PDS" src="https://github.com/user-attachments/assets/2ac9ee4e-3dd2-42f4-985b-6006504a822d" />
+
 
 ### Projeto de Componentes
 
