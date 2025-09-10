@@ -83,7 +83,47 @@ O projeto foi desenvolvido seguindo a metodologia **Scrum**, organizada em 4 spr
   - Sprint 3 → Perfil de usuário  
   - Sprint 4 → Ajustes de integração  
 
-> ⚠️ Backlog inicial, backlog final, gráficos burndown e análise de transbordo de tarefas devem ser adicionados futuramente (prints do Jira).  
+### Backlog inicial vs Backlog Final
+Comparando o backlog inicial e o final, podemos analisarmos a evolução do escopo do projeto. 
+**Análise:**
+O que foi planejado inicialmente foi parcialmente executado com alterações. 
+- O escopo principal (funcionalidades mais importantes do projeto como cadastro de usuário, editar perfil, busca de parceiros) foram implementadas. Porém, conforme avançamos, mais e mais funcionalidades necessárias foram surgindo com a demanda. Por conta disso, histórias que, anteriormente, haviam uma prioridade alta, foram "diminuídas" para outras funcionalidades que surgiram com nossa necessidade. Isso demonstra a importância e vantagem do método ágil que utilizamos durante o projeto.
+
+O backlog Inicial teve histórias que pensamos ser prioridade no começo. Teve as principais funções de um site de cadastro, encontro, etc.
+Conforme a necessidade, aumentamos o número de histórias no backlog para possíveis implementações.
+
+**Backlog Inicial:**
+![Imagem do WhatsApp de 2025-09-10 à(s) 12 27 45_9e1975be](https://github.com/user-attachments/assets/24ff5939-fdff-426f-bfab-3d768968cd2d)
+obs: na imagem, as etiquetas estão como tarefas, porém, depois alteramos para histórias!
+
+**Backlog Final:**
+![Imagem do WhatsApp de 2025-09-04 à(s) 14 41 44_fa4d196d](https://github.com/user-attachments/assets/7e133c46-70bd-4818-8146-0dc785d38d36)
+
+Percebe-se claramente um aumento significativo de novas histórias cadastradas no backlog. Isso decorre do fato da eficiência do modelo ágil que utilizamos. O modelo ágil garantiu para nós a organização de possíveis histórias implementadas em cada sprint. Por conta disso, conforme avançamos, novas necessidades surgiam e consequentemente, mais histórias com mais ou menos prioridades surgiam.
+
+## Gráficos Burndown das Sprints
+Os gráficos seguintes mostram a quantidade de Pontos de História e quantas delas foram implementadas durante a data do sprint. Gráficos esses que são de extrema importância para a análise da organização, demanda e entrega da equipe. 
+obs: os gráficos não foram gerados pelo Jira, pois, não conseguimos acesso aos relatórios. 
+
+- Sprint 1:
+<img width="1081" height="604" alt="image" src="https://github.com/user-attachments/assets/1fe9b139-aa33-4a91-8504-c810bf007be0" />
+Conseguimos implementar todas as histórias presentes na Sprint 1!
+
+- Sprint 2:
+<img width="1084" height="610" alt="image" src="https://github.com/user-attachments/assets/690bb78b-2150-475d-8786-4302a41125be" />
+Conseguimos implementar todas as histórias presentes na Sprint 2!
+
+- Sprint 3:
+<img width="1085" height="608" alt="image" src="https://github.com/user-attachments/assets/a86ad94f-516c-4039-a4bd-dd163cb0aeea" />
+Conseguimos implementar todas as histórias presentes na Sprint 3!
+
+- Sprint 4:
+<img width="1084" height="607" alt="image" src="https://github.com/user-attachments/assets/1cd44bf0-3da0-473e-8dfc-9992f806c3be" />
+Conseguimos implementar todas as histórias presentes na Sprint 4!
+
+**Conclusão:**
+Não houve nenhum transbordo de tarefas pois conseguimos executar todas as histórias que foram definidas em cada Sprint. Isso demonstra a eficiência que o método ágil possui para o trabalho em equipe e desenvolvimento de softwares.
+
 
 ### Discussão sobre Transbordos de Tarefas (Spillover)
 **Análise:**
@@ -91,13 +131,6 @@ Durante a execução do projeto, não ocorreu transbordo de tarefas.
 - A equipe conseguiu manter um ritmo de desenvolvimento constante e cumprir o escopo planejado para cada um dos quatro Sprints. Isso se deve a um bom trabalho de quebra de tarefas durante o planejamento (Sprint Planning) e à comunicação diária, que permitiu identificar e resolver impedimentos rapidamente.
 
 obs: Mesmo que não seja considerado um transbordo, em apenas 4 sprints, não foi possível realizar todas as histórias presentes no backlog. Conformes avançamos, mais e mais histórias iam surgindo e, num período de 1 mês (4 sprints de 1 semana cada) não foi possível executar todas as histórias. Porém, todas as histórias que foram para a Sprint foram concluídas pois, toda a equipe, focaram intensamente em cada história e sub-tarefas.
-
-### Backlog inicial vs Backlog Final
-Comparando o backlog inicial e o final, podemos analisarmos a evolução do escopo do projeto. 
-**Análise:**
-O que foi planejado inicialmente foi parcialmente executado com alterações. 
-- O escopo principal (funcionalidades mais importantes do projeto como cadastro de usuário, editar perfil, busca de parceiros) foram implementadas. Porém, conforme avançamos, mais e mais funcionalidades necessárias foram surgindo com a demanda. Por conta disso, histórias que, anteriormente, haviam uma prioridade alta, foram "diminuídas" para outras funcionalidades que surgiram com nossa necessidade. Isso demonstra a importância e vantagem do método ágil que utilizamos durante o projeto.
-
 
 ---
 
