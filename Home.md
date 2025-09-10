@@ -36,7 +36,7 @@ Assim, o SimBora promove:
 | 3  | Como usuário, quero enviar mensagens para outros parceiros de treino para que possamos combinar atividades.    | ⏳ TO DO      |
 | 4  | Como usuário, quero buscar parceiros de treino para encontrar pessoas que pratiquem os mesmos esportes que eu. | ✅ DONE       |
 | 5  | Como usuário, quero visualizar o perfil de outros usuários para conhecer suas informações de treino.           | ✅ DONE       |
-| 6  | Como usuário, quero editar meu perfil para manter meus dados atualizados.                                      | 🔄 IN PROGRESS |
+| 6  | Como usuário, quero editar meu perfil para manter meus dados atualizados.                                      | ✅ DONE       |
 | 7  | Como usuário, quero visualizar possíveis lugares de treino para escolher locais próximos a mim.                | ⏳ TO DO      |
 | 8  | Como usuário, quero enviar e receber solicitações de treino para combinar atividades de forma prática.         | ⏳ TO DO      |
 | 9  | Como usuário, quero avaliar meus parceiros de treino para ajudar outros usuários a escolher bons parceiros.    | ⏳ TO DO      |
