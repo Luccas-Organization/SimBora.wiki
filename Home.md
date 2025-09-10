@@ -94,6 +94,7 @@ Conforme a necessidade, aumentamos o número de histórias no backlog para poss�
 
 **Backlog Inicial:**
 ![Imagem do WhatsApp de 2025-09-10 à(s) 12 27 45_9e1975be](https://github.com/user-attachments/assets/24ff5939-fdff-426f-bfab-3d768968cd2d)
+
 obs: na imagem, as etiquetas estão como tarefas, porém, depois alteramos para histórias!
 
 **Backlog Final:**
@@ -102,8 +103,9 @@ obs: na imagem, as etiquetas estão como tarefas, porém, depois alteramos para 
 Percebe-se claramente um aumento significativo de novas histórias cadastradas no backlog. Isso decorre do fato da eficiência do modelo ágil que utilizamos. O modelo ágil garantiu para nós a organização de possíveis histórias implementadas em cada sprint. Por conta disso, conforme avançamos, novas necessidades surgiam e consequentemente, mais histórias com mais ou menos prioridades surgiam.
 
 ## Gráficos Burndown das Sprints
-Os gráficos seguintes mostram a quantidade de Pontos de História e quantas delas foram implementadas durante a data do sprint. Gráficos esses que são de extrema importância para a análise da organização, demanda e entrega da equipe. 
-obs: os gráficos não foram gerados pelo Jira, pois, não conseguimos acesso aos relatórios. 
+Os gráficos seguintes mostram a quantidade de Pontos de História e quantas delas foram implementadas durante a data do sprint. Gráficos esses que são de extrema importância para a análise da organização, demanda e entrega da equipe.
+ 
+obs: os gráficos não foram gerados pelo Jira, pois, não conseguimos acesso aos relatórios, então fizemos a partir de um site para mostrarmos a quantidade de histórias por sprints e se conseguimos ou não implementarmos todas as histórias.
 
 - Sprint 1:
 <img width="1081" height="604" alt="image" src="https://github.com/user-attachments/assets/1fe9b139-aa33-4a91-8504-c810bf007be0" />
