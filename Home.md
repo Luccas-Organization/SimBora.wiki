@@ -232,7 +232,7 @@ Após a execução das ferramentas, os seguintes resultados foram obtidos e anal
 - Tamanho e Escala do Projeto
 - - Backend(Java): O SonarQube analisou um total de 3253 linhas de código (LOC).
 
-Frontend(Typescript): A análise com ESLint e ferramentas auxiliares contabilizou 2804 linhas de código (LOC).
+- - Frontend(Typescript): A análise com ESLint e ferramentas auxiliares contabilizou 2804 linhas de código (LOC).
 
 - - Análise: O tamanho do projeto total (aproximadamente 6057 linhas de código) é consistente com o escopo de um sistema MVP desenvolvido ao longo de quatro sprints. Os números indicam uma distribuição equilibrada entre as responsabilidades do frontend e do backend, o que era esperado dado a arquitetura SPA com uma API REST dedicada. 
 
