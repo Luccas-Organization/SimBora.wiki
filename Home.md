@@ -22,8 +22,18 @@ Assim, o SimBora promove:
 - **Motivação**, já que treinar em conjunto aumenta o comprometimento e a adesão.  
 
 > A proposta é transformar a busca por parceiros de treino em uma experiência simples, intuitiva e divertida. 
- 
-## Prints das Telas - Tela inicial do SimBora: ![pag1](https://github.com/user-attachments/assets/f9630f1a-c2b8-42c6-843f-1c7f03460a2e) - Tela de login ![pag2](https://github.com/user-attachments/assets/0797db33-284f-4b2d-b834-beb385acdc3d) - Tela para buscar uma atividade ![pag3](https://github.com/user-attachments/assets/003cf05b-86ae-4f42-9e36-66b05f2fa300) - Tela do perfil do usuário ![pag4](https://github.com/user-attachments/assets/f2cdf0e0-d6e2-41eb-9711-8dc3a5199391)
+
+
+## Prints das Telas 
+- Tela inicial do SimBora: ![pag1](https://github.com/user-attachments/assets/27618b7c-2b92-4d2e-874e-5ca7118072ec) 
+- tela cadastro step 1 ![pag2](https://github.com/user-attachments/assets/36afba7a-c5be-4ecf-9f7f-dfe8ca281dec) 
+- tela cadastro step 2 ![pag3](https://github.com/user-attachments/assets/cd30f261-805a-49ca-9d56-2cf641e28c88) 
+- tela cadastro step 3 ![pag4](https://github.com/user-attachments/assets/8a5e8574-ca79-4022-b43a-5792a12301ac)
+- Tela login ![pag5](https://github.com/user-attachments/assets/88103430-e6de-43ed-b6e7-56b5c93a09e8)
+- Tela aplicativo ![pag6](https://github.com/user-attachments/assets/29ce75fe-fc3b-463b-9369-8a0aae893b82)
+- Tela resultados busca de atividade ![pag7](https://github.com/user-attachments/assets/3b9d9768-3603-468f-b05f-07861b417085)
+- Tela do perfil do usuário ![pag8](https://github.com/user-attachments/assets/c59c8900-8d4f-46ce-8e6a-574e932c2e06)
+- Tela tela editar perfil usuario ![pag9](https://github.com/user-attachments/assets/ce4cc529-5ade-46ee-9218-96a22c6f7430)
 ---
 
 ## 📋 Requisitos
