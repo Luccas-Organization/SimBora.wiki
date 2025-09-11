@@ -167,7 +167,8 @@ Este diagrama ilustra como o usuário interage exclusivamente com o Frontend, qu
 
 ### 🔹 Diagrama UML
 
-<img width="3720" height="3203" alt="UML_PDS" src="https://github.com/user-attachments/assets/2ac9ee4e-3dd2-42f4-985b-6006504a822d" />
+![pag10](https://github.com/user-attachments/assets/2ac9ee4e-3dd2-42f4-985b-6006504a822d)
+
 
 
 ### Projeto de Componentes
